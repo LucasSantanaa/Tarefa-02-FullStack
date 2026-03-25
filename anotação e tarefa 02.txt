@@ -1,0 +1,38 @@
+docker exec -it mysql_fullstack bash
+mysql -u root -p
+root
+
+show databases;
+
+USE loja_de_carros
+
+CREATE TABLE carros(
+id INT AUTO_INCREMENT PRIMARY KEY,
+modelo VARCHAR(255) NOT NULL,
+marca VARCHAR(255) NOT NULL,
+ano INT(4) NOT NULL
+);
+
+
+insert into carros
+INSERT INTO carros (modelo, marca, ano)
+VALUES ('Civic', 'Honda', 2020);
+
+------------------------------
+thunderclient
+http://localhost:3000/users
+{
+  "nome": "Lucas"
+}
+
+http://localhost:3000/cars
+{
+  "modelo": "Civic Turbo",
+  "marca": "Honda",
+  "ano": 2023
+}
+------------------------------
+
+
+no arquivo CarController e outros metodos nao usado,post put delete, uptade 
+fazer todos os outros metodos que nao tem la, e fazer os testes pelo thunderclient(se possivel) 
